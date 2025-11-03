@@ -1,84 +1,108 @@
 :root {
-  --first-color: #3f4143;
-  --second-color: #ededed8f;
-  --third-color: #e7ff5c8f;
+  --first-color: #f4f4f4;
+  --second-color: #fff8f88f;
+  --third-color: #00000090;
 }
 * {
   padding: 0;
   margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
 }
 
 div.container {
   background-image: url("OIP.jpg");
   background-repeat: no-repeat;
+  background-size: cover;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
   width: 100%;
-  height: 100vh;
-  position: fixed;
+  height: 100%;
+  overflow: hidden;
 }
 
+/* INFORMATION SECTION STYLES */
+
 section.information {
-  /* border: 1px solid rgb(0, 251, 255); */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-basis: 35%;
   background-color: var(--third-color);
-  border-radius: 10px;
-  width: 500px;
-  height: inherit;
-  margin: 15px;
+  border-radius: 10px 10px 0 0;
+  width: 450px;
+  margin-left: 15px;
+  margin-top: 15px;
+  padding: 35px;
 }
 
 section.information h4 {
-  font-size: 3rem;
+  font-size: 4rem;
+  text-shadow: 0 0 9px#fff;
   color: var(--first-color);
   text-align: center;
-  padding: 70px 50px 0 50px;
 }
 
 section.information p {
-  padding: 50px 50px 0 50px;
   color: var(--second-color);
   font-style: italic;
   text-align: center;
   font-size: 1.5rem;
 }
 
-section.information h5 {
-  font-size: 2rem;
-  color: var(--first-color);
-  text-align: center;
-  padding: 70px 50px 0 50px;
-}
-
 section.information input {
-  margin-top: 80px;
   background-color: #e7d21b;
   padding: 10px 30px;
   font-style: italic;
-}
-
-section.information input {
   cursor: pointer;
+  transition: transform 100ms linear;
 }
 
-section.information div {
+section.information input:hover {
+  color: #e7d21b;
+  background-color: rgba(86, 85, 85, 0);
+  font-weight: bold;
+}
+
+section.information input:active {
+  transform: scale(0.95);
+}
+
+section.information h5 {
+  font-size: 1.8rem;
+  color: var(--first-color);
   text-align: center;
 }
+
+/* MENU STYLES  */
 
 section.menu {
-  position: absolute;
-  top: 50px;
-  left: 670px;
+  flex-basis: 65%;
   font-size: 1.5rem;
-  text-align: center;
-  /* box-shadow: 1px 0px 20px #000; */
   border-radius: 2px;
 }
 
-section.menu li {
-  display: inline;
-  margin: 0 50px;
+section.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px;
 }
 
-section.menu li a {
-  color: rgba(27, 26, 26, 0.903);
+section.menu a {
+  color: rgb(27, 26, 26);
   /* text-decoration: none; */
   font-weight: bold;
+}
+
+section.menu li:hover a {
+  color: #fff;
 }
